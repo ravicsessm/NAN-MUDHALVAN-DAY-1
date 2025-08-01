@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Personal Page</title>
+  <style>
+    /* CSS3 Styling */
+
+    body {
+      background-color: #f0f8ff;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-top: 10px;
+    }
+
+    footer a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #0077cc;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header with your name -->
+  <header>
+    <h1>John Doe</h1>
+  </header>
+
+  <!-- Bio section -->
+  <section>
+    <p>Hello! I'm John, a web development enthusiast learning HTML, CSS, and JavaScript. I love building websites and exploring new technologies.</p>
+    
+    <!-- Profile Image -->
+    <img src="https://via.placeholder.com/150" alt="John Doe Profile Picture">
+
+    <!-- Button with JavaScript -->
+    <button id="welcomeBtn">Click Me</button>
+  </section>
+
+  <!-- Footer with social media link -->
+  <footer>
+    <p>Connect with me on 
+      <a href="https://twitter.com/yourprofile" target="_blank">Twitter</a>
+    </p>
+  </footer>
+
+  <!-- JavaScript Section -->
+  <script>
+    document.getElementById('welcomeBtn').addEventListener('click', function() {
+      alert('Welcome, John Doe!');
+    });
+  </script>
+
+</body>
+</html>
